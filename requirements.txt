@@ -1,0 +1,6 @@
+langgraph
+langchain-google-genai
+langchain-chroma
+langchain-community
+beautifulsoup4
+tiktoken
